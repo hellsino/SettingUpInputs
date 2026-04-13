@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "SettingUpInputs",
+			"Path": "C:\\Users\\zxwang\\Documents\\Unreal Projects\\SettingUpInputs\\Source\\SettingUpInputs.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "SettingUpInputsEditor",
+			"Path": "C:\\Users\\zxwang\\Documents\\Unreal Projects\\SettingUpInputs\\Source\\SettingUpInputsEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

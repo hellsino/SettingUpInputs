@@ -1,0 +1,21 @@
+{
+    "Version": "1.1",
+    "Data": {
+        "Source": "c:\\users\\zxwang\\documents\\unreal projects\\settingupinputs\\intermediate\\build\\win64\\unrealeditor\\inc\\settingupinputs\\examplecharacter.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\program files\\unrealengine-5.0.0-release\\engine\\intermediate\\build\\win64\\unrealeditor\\development\\engine\\sharedpch.engine.shadowerrors.h.pch",
+        "Includes": [
+            "c:\\users\\zxwang\\documents\\unreal projects\\settingupinputs\\intermediate\\build\\win64\\unrealeditor\\development\\settingupinputs\\definitions.settingupinputs.h",
+            "c:\\users\\zxwang\\documents\\unreal projects\\settingupinputs\\source\\settingupinputs\\examplecharacter.h",
+            "c:\\program files\\unrealengine-5.0.0-release\\engine\\source\\runtime\\engine\\classes\\gameframework\\character.h",
+            "c:\\program files\\unrealengine-5.0.0-release\\engine\\source\\runtime\\engine\\classes\\gameframework\\charactermovementreplication.h",
+            "c:\\program files\\unrealengine-5.0.0-release\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\charactermovementreplication.generated.h",
+            "c:\\program files\\unrealengine-5.0.0-release\\engine\\source\\runtime\\engine\\classes\\gameframework\\rootmotionsource.h",
+            "c:\\program files\\unrealengine-5.0.0-release\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\rootmotionsource.generated.h",
+            "c:\\program files\\unrealengine-5.0.0-release\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\character.generated.h",
+            "c:\\users\\zxwang\\documents\\unreal projects\\settingupinputs\\intermediate\\build\\win64\\unrealeditor\\inc\\settingupinputs\\examplecharacter.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\Users\\zxwang\\Documents\\Unreal Projects\\SettingUpInputs\\Source\\SettingUpInputs\\SettingUpInputs.Build.cs",
+		"C:\\Users\\zxwang\\Documents\\Unreal Projects\\SettingUpInputs\\Source\\SettingUpInputs.Target.cs",
+		"C:\\Users\\zxwang\\Documents\\Unreal Projects\\SettingUpInputs\\Source\\SettingUpInputsEditor.Target.cs"
+	],
+	"EngineVersion": "5.0.0"
+}

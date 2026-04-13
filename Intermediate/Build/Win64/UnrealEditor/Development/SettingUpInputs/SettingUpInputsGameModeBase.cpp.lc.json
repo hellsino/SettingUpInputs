@@ -1,0 +1,19 @@
+{
+    "Version": "1.1",
+    "Data": {
+        "Source": "c:\\users\\zxwang\\documents\\unreal projects\\settingupinputs\\source\\settingupinputs\\settingupinputsgamemodebase.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\program files\\unrealengine-5.0.0-release\\engine\\intermediate\\build\\win64\\unrealeditor\\development\\engine\\sharedpch.engine.shadowerrors.h.pch",
+        "Includes": [
+            "c:\\users\\zxwang\\documents\\unreal projects\\settingupinputs\\intermediate\\build\\win64\\unrealeditor\\development\\settingupinputs\\definitions.settingupinputs.h",
+            "c:\\users\\zxwang\\documents\\unreal projects\\settingupinputs\\source\\settingupinputs\\settingupinputsgamemodebase.h",
+            "c:\\program files\\unrealengine-5.0.0-release\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamemodebase.h",
+            "c:\\program files\\unrealengine-5.0.0-release\\engine\\source\\runtime\\engine\\classes\\engine\\serverstatreplicator.h",
+            "c:\\program files\\unrealengine-5.0.0-release\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\serverstatreplicator.generated.h",
+            "c:\\program files\\unrealengine-5.0.0-release\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\gamemodebase.generated.h",
+            "c:\\users\\zxwang\\documents\\unreal projects\\settingupinputs\\intermediate\\build\\win64\\unrealeditor\\inc\\settingupinputs\\settingupinputsgamemodebase.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

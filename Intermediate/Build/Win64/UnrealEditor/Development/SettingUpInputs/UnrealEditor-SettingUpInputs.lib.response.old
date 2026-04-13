@@ -1,0 +1,15 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-SettingUpInputs.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"..\Intermediate\Build\Win64\UnrealEditor\Development\Engine\SharedPCH.Engine.ShadowErrors.h.obj"
+"C:\Users\zxwang\Documents\Unreal Projects\SettingUpInputs\Intermediate\Build\Win64\UnrealEditor\Development\SettingUpInputs\SettingUpInputs.cpp.obj"
+"C:\Users\zxwang\Documents\Unreal Projects\SettingUpInputs\Intermediate\Build\Win64\UnrealEditor\Development\SettingUpInputs\SettingUpInputsGameModeBase.cpp.obj"
+"C:\Users\zxwang\Documents\Unreal Projects\SettingUpInputs\Intermediate\Build\Win64\UnrealEditor\Development\SettingUpInputs\SettingUpInputs.init.gen.cpp.obj"
+"C:\Users\zxwang\Documents\Unreal Projects\SettingUpInputs\Intermediate\Build\Win64\UnrealEditor\Development\SettingUpInputs\SettingUpInputsGameModeBase.gen.cpp.obj"
+"..\Intermediate\Build\Win64\UnrealEditor\Development\Default.rc2.res"
+/OUT:"C:\Users\zxwang\Documents\Unreal Projects\SettingUpInputs\Intermediate\Build\Win64\UnrealEditor\Development\SettingUpInputs\UnrealEditor-SettingUpInputs.lib"
